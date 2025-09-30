@@ -1,0 +1,31 @@
+# Laravel Backend
+backend/example-app/node_modules/
+backend/example-app/vendor/
+backend/example-app/.env
+backend/example-app/.env.backup
+backend/example-app/storage/*.key
+backend/example-app/.phpunit.result.cache
+backend/example-app/storage/logs/*.log
+
+# React Frontend
+frontend/ecommerce-frontend/node_modules/
+frontend/ecommerce-frontend/build/
+frontend/ecommerce-frontend/.env.local
+frontend/ecommerce-frontend/.env.development.local
+frontend/ecommerce-frontend/.env.test.local
+frontend/ecommerce-frontend/.env.production.local
+
+# General
+*.log
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
